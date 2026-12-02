@@ -3,11 +3,19 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "Legal AI Platform (deployment configuration)"
 authors:
-  - family-names: "Mustafa"
-    given-names: "Cecep"
+  - family-names: Mustafa
+    given-names: Cecep
     orcid: "https://orcid.org/0000-0003-0037-497X"
-    affiliation: "Indonesian Judicial College (IJC)"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
 abstract: "Docker Compose deployment configuration for a legal AI API backend with a Redis state cache."
 repository-code: "https://github.com/bsdkijc-dev/legal-ai-platform"
 license: MIT
 keywords: [Indonesia, legal AI, Docker, deployment]
+doi: "10.5281/zenodo.24420017"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24420017"
+    description: "Zenodo archive"
+  - type: url
+    value: "https://github.com/bsdkijc-dev/legal-ai-platform"
+    description: "GitHub repository"
